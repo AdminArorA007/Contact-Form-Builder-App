@@ -1,0 +1,43 @@
+# Secrets & local configuration (NEVER commit)
+config.php
+config.local.php
+.env
+.env.*
+
+# Runtime storage, rate-limit data, databases & logs
+storage/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+error_log
+
+# Temporary / renamed wizard copies & archives
+# (Keeps setup.php tracked; ignores randomized live-server copies)
+setup-*.php
+setup_*.php
+contact-form.zip
+contact-form/
+
+# Optional: uncomment if you run git inside the same folder where you test generated output
+# contact.php
+# contact.css
+# embed-snippet.php
+# embed-snippet.html
+# send.php
+# inbox.php
+# config.example.php
+
+# Editor, backup & OS clutter
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
