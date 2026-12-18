@@ -186,6 +186,10 @@ Edit these anytime in `config.php` without re-running `setup.php`:
 - Planned companion: a lightweight, zero-bloat **WordPress plugin** built on the same privacy-first, SMTP-free design.
 
 ---
+****Live Demo:****
+https://it-india.com/apps/contact-form/contact.php
+
+---
 
 ## Feedback & Issues
 
